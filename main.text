@@ -1,0 +1,25 @@
+\documentclass{plantillauft}
+
+\begin{document}
+
+%----------- Informacion del grupo ---------
+
+\titulo{Titulo} 
+\prof{profe} 
+\alumnos{Benjamín Echeverría Vargas\\integrantes\\integrantes\\integrantes }
+
+%----------- Portada -------------------
+        
+\fairemarges 
+\portada
+\tableofcontents 
+
+\bigskip
+\newpage
+
+% --- Sección de Ideas ---
+\section{Introducción}
+
+\subsection{}
+
+\end{document}
